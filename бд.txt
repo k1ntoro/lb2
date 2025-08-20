@@ -1,0 +1,91 @@
+use onlineShopDB
+db.createCollection('products')
+db.products.insert([
+  {
+    name: "Процесор Intel Core i5-10400F",
+    price: 5200,
+    quantity: 15,
+    manufacturer: "Intel",
+    category: "Процесори",
+    reviews: [
+      { author: "Іван", text: "Хороший процесор за свої гроші", rating: 4 },
+      { author: "Марія", text: "Працює стабільно, рекомендую", rating: 5 }
+    ],
+    condition: "new"
+  },
+  {
+    name: "Материнська плата ASUS PRIME B450M-A",
+    price: 2800,
+    quantity: 8,
+    manufacturer: "ASUS",
+    category: "Материнські плати",
+    reviews: [
+      { author: "Петро", text: "Добра материнка", rating: 4 }
+    ],
+    condition: "new"
+  },
+  {
+    name: "Відеокарта Nvidia GeForce RTX 3060",
+    price: 12000,
+    quantity: 0,
+    manufacturer: "Nvidia",
+    category: "Відеокарти",
+    condition: "new"
+  },
+  {
+    name: "Оперативна пам'ять Kingston 16GB DDR4",
+    price: 1500,
+    quantity: 20,
+    manufacturer: "Kingston",
+    category: "Оперативна пам'ять",
+    condition: "new"
+  },
+  {
+    name: "SSD Samsung 970 EVO 500GB",
+    price: 2200,
+    quantity: 12,
+    manufacturer: "Samsung",
+    category: "Накопичувачі",
+    condition: "new"
+  },
+  {
+    name: "Блок живлення Corsair RM750x",
+    price: 3500,
+    quantity: 5,
+    manufacturer: "Corsair",
+    category: "Блоки живлення",
+    condition: "new"
+  },
+  {
+    name: "Корпус Corsair 4000D",
+    price: 2800,
+    quantity: 0,
+    manufacturer: "Corsair",
+    category: "Корпуси",
+    condition: "new"
+  },
+  {
+    name: "Клавіатура Logitech G Pro",
+    price: 2000,
+    quantity: 10,
+    manufacturer: "Logitech",
+    category: "Периферія",
+    condition: "new"
+  },
+  {
+    name: "Монітор LG 27GL850",
+    price: 9000,
+    quantity: 3,
+    manufacturer: "LG",
+    category: "Монітори",
+    condition: "new"
+  },
+  {
+    name: "Миша Razer DeathAdder V2",
+    price: 1800,
+    quantity: 7,
+    manufacturer: "Razer",
+    category: "Периферія",
+    condition: "new"
+  }
+])
